@@ -1,9 +1,9 @@
 aws_dbt_project:
   outputs:
     dev:
-      account: QNKIFNQ-EP06269
+      account: *************
       database: AIRBNB
-      password: 25072005@Jd.,345
+      password: **************
       role: ACCOUNTADMIN
       schema: dbt_schema
       threads: 1
