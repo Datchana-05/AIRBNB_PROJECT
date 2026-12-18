@@ -42,4 +42,4 @@ models:
       +materialized: table
       +schema: gold
       ephemeral:
-        +materialized:ephemeral
+        +materialized: ephemeral
