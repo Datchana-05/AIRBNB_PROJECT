@@ -1,0 +1,9 @@
+sources:
+    - name: staging  
+    # SAME AS SCHEMA NAME IS BEST 
+      database : AIRBNB
+      schema : staging
+      tables:
+        - name : listings
+        - name :  hosts
+        - name: bookings

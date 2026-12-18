@@ -1,0 +1,6 @@
+{
+    "files.exclude": {
+        "**/.git": false
+    },
+    "dbt.perspectiveTheme": "Vintage"
+}
